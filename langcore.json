@@ -1,10 +1,11 @@
 {
   "schema": 1,
   "name": "Cartethyia Live2D Pack",
+  "author": "deadeyelover",
+  "license": "CC BY-NC-ND 4.0",
   "characters": [
     {
-      "id": "cartethyia",
-      "path": "characters/cartethyia"
+      "pack": "characters/cartethyia/pack.json"
     }
   ]
 }
