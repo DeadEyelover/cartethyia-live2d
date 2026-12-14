@@ -1,0 +1,1001 @@
+{
+  "schema": 2,
+  "modelName": "Cartethyia · Wuthering Waves Fan Live2D (43 Parts)",
+  "version": "1.0.1-nb3-rgba",
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "headPivot": [
+    431.5,
+    314.0
+  ],
+  "neckPivot": [
+    431.5,
+    338.0
+  ],
+  "eyeRCenter": [
+    394.6,
+    241.2
+  ],
+  "eyeLCenter": [
+    469.0,
+    240.9
+  ],
+  "mouthCenter": [
+    431.5,
+    289.5
+  ],
+  "bust": {
+    "left": [
+      468.0,
+      480.0
+    ],
+    "right": [
+      395.0,
+      480.0
+    ],
+    "radius": [
+      42.0,
+      44.0
+    ],
+    "amount": 0.48
+  },
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "후발",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        432.0,
+        210.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./parts/back_hair.png",
+      "bounds": {
+        "x": 127,
+        "y": 81,
+        "w": 610,
+        "h": 668
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm & Sleeve",
+      "nameZh": "오른팔과 소매",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        328.0,
+        398.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./parts/arm_R.png",
+      "bounds": {
+        "x": 59,
+        "y": 353,
+        "w": 305,
+        "h": 752
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Sleeve",
+      "nameZh": "왼팔과 소매",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        536.0,
+        398.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./parts/arm_L.png",
+      "bounds": {
+        "x": 500,
+        "y": 353,
+        "w": 298,
+        "h": 739
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Base Body & Extended Neck",
+      "nameZh": "신체 소체 및 연장 목",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        432.0,
+        560.0
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./parts/body_inner.png",
+      "bounds": {
+        "x": 293,
+        "y": 280,
+        "w": 278,
+        "h": 872
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Jaw Cast Shadow",
+      "nameZh": "턱 아래 목 그림자",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        432.0,
+        326.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./parts/neck_shadow.png",
+      "bounds": {
+        "x": 402,
+        "y": 304,
+        "w": 60,
+        "h": 45
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Pleated Skirt & Blue Drapes",
+      "nameZh": "주름치마와 푸른 자락",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        432.0,
+        620.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./parts/skirt_pleated.png",
+      "bounds": {
+        "x": 213,
+        "y": 595,
+        "w": 438,
+        "h": 406
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "bodice_chest",
+      "name": "Ornate Dress Bodice & Sashes",
+      "nameZh": "드레스 상의와 금장 리본",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        432.0,
+        460.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./parts/bodice_chest.png",
+      "bounds": {
+        "x": 319,
+        "y": 308,
+        "w": 226,
+        "h": 668
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_R",
+      "name": "Right Elf Ear & Earrings",
+      "nameZh": "오른쪽 엘프 귀",
+      "group": "head",
+      "zIndex": 7,
+      "pivot": [
+        354.0,
+        246.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./parts/ear_R.png",
+      "bounds": {
+        "x": 301,
+        "y": 224,
+        "w": 77,
+        "h": 62
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_L",
+      "name": "Left Elf Ear & Earrings",
+      "nameZh": "왼쪽 엘프 귀",
+      "group": "head",
+      "zIndex": 8,
+      "pivot": [
+        509.0,
+        246.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./parts/ear_L.png",
+      "bounds": {
+        "x": 486,
+        "y": 224,
+        "w": 77,
+        "h": 62
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Earless Face Base",
+      "nameZh": "얼굴 베이스",
+      "group": "head",
+      "zIndex": 9,
+      "pivot": [
+        432.0,
+        235.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./parts/face_base.png",
+      "bounds": {
+        "x": 352,
+        "y": 113,
+        "w": 160,
+        "h": 208
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "blush",
+      "name": "Cheek Blush",
+      "nameZh": "볼 홍조",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        432.0,
+        261.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./parts/blush.png",
+      "bounds": {
+        "x": 359,
+        "y": 243,
+        "w": 147,
+        "h": 40
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "forehead_emblem",
+      "name": "Forehead Emblem",
+      "nameZh": "이마 문양",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        432.0,
+        204.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./parts/forehead_emblem.png",
+      "bounds": {
+        "x": 424,
+        "y": 173,
+        "w": 16,
+        "h": 61
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "코",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        432.0,
+        269.0
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./parts/nose.png",
+      "bounds": {
+        "x": 429,
+        "y": 263,
+        "w": 6,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Eye Sclera",
+      "nameZh": "오른쪽 흰자(스텐실)",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        394.6,
+        241.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 374,
+        "y": 231,
+        "w": 41,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Eye Iris",
+      "nameZh": "오른쪽 푸른 홍채",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        394.6,
+        241.2
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./parts/eye_R_iris.png",
+      "bounds": {
+        "x": 380,
+        "y": 230,
+        "w": 30,
+        "h": 25
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "name": "Right Eye Sub Highlight",
+      "nameZh": "오른쪽 보조 하이라이트",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        394.6,
+        241.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./parts/eye_R_highlight_sub.png",
+      "bounds": {
+        "x": 394,
+        "y": 240,
+        "w": 11,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Eye Main Highlight",
+      "nameZh": "오른쪽 주 하이라이트",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        394.6,
+        241.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 384,
+        "y": 232,
+        "w": 13,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Eye Starry Sparkle",
+      "nameZh": "오른쪽 별눈 이펙트",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        394.6,
+        241.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./parts/eye_R_starry.png",
+      "bounds": {
+        "x": 384,
+        "y": 230,
+        "w": 22,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lashes",
+      "nameZh": "오른쪽 아래 속눈썹",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        394.6,
+        251.2
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 376,
+        "y": 247,
+        "w": 32,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lashes",
+      "nameZh": "오른쪽 위 속눈썹",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        394.6,
+        234.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 361,
+        "y": 228,
+        "w": 55,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "Right Eyelid Crease",
+      "nameZh": "오른쪽 쌍꺼풀",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        394.6,
+        227.2
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./parts/eye_R_crease.png",
+      "bounds": {
+        "x": 368,
+        "y": 222,
+        "w": 47,
+        "h": 10
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Eye",
+      "nameZh": "오른쪽 감은 눈",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        394.6,
+        241.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./parts/eye_R_closed.png",
+      "bounds": {
+        "x": 372,
+        "y": 235,
+        "w": 45,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Eye Sclera",
+      "nameZh": "왼쪽 흰자(스텐실)",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        469.0,
+        240.9
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 448,
+        "y": 230,
+        "w": 41,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Eye Iris",
+      "nameZh": "왼쪽 푸른 홍채",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        469.0,
+        240.9
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./parts/eye_L_iris.png",
+      "bounds": {
+        "x": 454,
+        "y": 229,
+        "w": 30,
+        "h": 25
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "Left Eye Sub Highlight",
+      "nameZh": "왼쪽 보조 하이라이트",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        469.0,
+        240.9
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 468,
+        "y": 239,
+        "w": 12,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Eye Main Highlight",
+      "nameZh": "왼쪽 주 하이라이트",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        469.0,
+        240.9
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 458,
+        "y": 232,
+        "w": 13,
+        "h": 12
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Eye Starry Sparkle",
+      "nameZh": "왼쪽 별눈 이펙트",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        469.0,
+        240.9
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./parts/eye_L_starry.png",
+      "bounds": {
+        "x": 458,
+        "y": 230,
+        "w": 22,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lashes",
+      "nameZh": "왼쪽 아래 속눈썹",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        469.0,
+        250.9
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 454,
+        "y": 246,
+        "w": 34,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lashes",
+      "nameZh": "왼쪽 위 속눈썹",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        469.0,
+        233.9
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 448,
+        "y": 228,
+        "w": 55,
+        "h": 16
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "Left Eyelid Crease",
+      "nameZh": "왼쪽 쌍꺼풀",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        469.0,
+        226.9
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./parts/eye_L_crease.png",
+      "bounds": {
+        "x": 449,
+        "y": 222,
+        "w": 47,
+        "h": 10
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Eye",
+      "nameZh": "왼쪽 감은 눈",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        469.0,
+        240.9
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./parts/eye_L_closed.png",
+      "bounds": {
+        "x": 447,
+        "y": 234,
+        "w": 44,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity Mask",
+      "nameZh": "입 안 스텐실",
+      "group": "face",
+      "zIndex": 31,
+      "pivot": [
+        431.5,
+        289.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./parts/mouth_cavity.png",
+      "bounds": {
+        "x": 416,
+        "y": 284,
+        "w": 31,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Mouth Tongue",
+      "nameZh": "혀",
+      "group": "face",
+      "zIndex": 32,
+      "pivot": [
+        431.5,
+        294.5
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./parts/mouth_tongue.png",
+      "bounds": {
+        "x": 418,
+        "y": 289,
+        "w": 27,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "윗니",
+      "group": "face",
+      "zIndex": 33,
+      "pivot": [
+        431.5,
+        287.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./parts/mouth_teeth.png",
+      "bounds": {
+        "x": 417,
+        "y": 283,
+        "w": 29,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Mouth Lips",
+      "nameZh": "벌린 입술선",
+      "group": "face",
+      "zIndex": 34,
+      "pivot": [
+        431.5,
+        289.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 416,
+        "y": 285,
+        "w": 31,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "O / Pout Mouth",
+      "nameZh": "O형 입",
+      "group": "face",
+      "zIndex": 35,
+      "pivot": [
+        431.5,
+        289.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./parts/mouth_pout.png",
+      "bounds": {
+        "x": 423,
+        "y": 283,
+        "w": 17,
+        "h": 16
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Gentle Smile",
+      "nameZh": "다문 미소",
+      "group": "face",
+      "zIndex": 36,
+      "pivot": [
+        431.5,
+        289.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./parts/mouth_closed.png",
+      "bounds": {
+        "x": 417,
+        "y": 284,
+        "w": 29,
+        "h": 12
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow",
+      "nameZh": "오른쪽 눈썹",
+      "group": "face",
+      "zIndex": 37,
+      "pivot": [
+        391.0,
+        212.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./parts/brow_R.png",
+      "bounds": {
+        "x": 364,
+        "y": 208,
+        "w": 55,
+        "h": 12
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow",
+      "nameZh": "왼쪽 눈썹",
+      "group": "face",
+      "zIndex": 38,
+      "pivot": [
+        473.0,
+        212.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./parts/brow_L.png",
+      "bounds": {
+        "x": 445,
+        "y": 208,
+        "w": 55,
+        "h": 12
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair",
+      "nameZh": "오른쪽 옆머리",
+      "group": "hair",
+      "zIndex": 39,
+      "pivot": [
+        345.0,
+        230.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./parts/hair_side_R.png",
+      "bounds": {
+        "x": 127,
+        "y": 212,
+        "w": 264,
+        "h": 503
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair",
+      "nameZh": "왼쪽 옆머리",
+      "group": "hair",
+      "zIndex": 40,
+      "pivot": [
+        519.0,
+        230.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./parts/hair_side_L.png",
+      "bounds": {
+        "x": 470,
+        "y": 212,
+        "w": 267,
+        "h": 503
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Bangs & Crown Hair",
+      "nameZh": "앞머리와 정수리",
+      "group": "hair",
+      "zIndex": 41,
+      "pivot": [
+        432.0,
+        155.0
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./parts/hair_bangs.png",
+      "bounds": {
+        "x": 321,
+        "y": 81,
+        "w": 224,
+        "h": 287
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headwear_crown",
+      "name": "Silver-Blue Thorn Crown",
+      "nameZh": "은청색 가시 왕관",
+      "group": "accessory",
+      "zIndex": 42,
+      "pivot": [
+        432.0,
+        162.0
+      ],
+      "meshCols": 10,
+      "meshRows": 6,
+      "src": "./parts/headwear_crown.png",
+      "bounds": {
+        "x": 288,
+        "y": 110,
+        "w": 292,
+        "h": 104
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}

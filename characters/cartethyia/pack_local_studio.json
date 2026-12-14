@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "cartethyia",
+  "creator": {
+    "name": "Fan-made (Wuthering Waves)",
+    "url": "https://github.com/"
+  },
+  "order": 99,
+  "accent": "#4A90E2",
+  "assetBase": "./characters/cartethyia",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.13,
+      "offsetY": 6.5
+    },
+    "eyeGaze": {
+      "irisX": 4.2,
+      "irisUpY": 2.4,
+      "irisDownY": 2.8,
+      "pupilX": 4.2,
+      "pupilUpY": 2.4,
+      "pupilDownY": 2.8,
+      "highlightMainX": 4.5,
+      "highlightMainY": 2.8,
+      "highlightSubX": 3.8,
+      "highlightSubY": 2.2
+    }
+  },
+  "license": "Fan-art non-commercial use only (Original IP: Kuro Games - Wuthering Waves)",
+  "i18n": {
+    "ko": {
+      "name": "카르티시아",
+      "studioTitle": "카르티시아 Studio",
+      "tagline": "명조: 워더링 웨이브 · 43파츠 Live2D 모델",
+      "featureHint": "은청색 가시 왕관, 엘프 귀, 금발 장발 및 스커트·소매 물리 연동",
+      "keywords": "카르티시아 명조 cartethyia wuthering waves 엘프 금발 왕관"
+    },
+    "en": {
+      "name": "Cartethyia",
+      "studioTitle": "Cartethyia Studio",
+      "tagline": "Wuthering Waves · 43-Part Live2D Model",
+      "featureHint": "Silver-blue thorn crown, elf ears, long blonde hair & skirt physics",
+      "keywords": "cartethyia wuthering waves elf blonde crown blue dress"
+    },
+    "ja": {
+      "name": "カルテジア",
+      "studioTitle": "カルテジア Studio",
+      "tagline": "鳴潮 · 43パーツ Live2Dモデル",
+      "featureHint": "銀青の茨の冠・エルフ耳・金髪ロング＆スカート物理連動",
+      "keywords": "カルテジア 鳴潮 cartethyia エルフ 金髪 冠"
+    },
+    "zh-CN": {
+      "name": "卡提希娅",
+      "studioTitle": "卡提希娅 Studio",
+      "tagline": "鸣潮 · 43 件精模",
+      "featureHint": "银蓝荆棘王冠、精灵耳、金色长发与裙摆物理联动",
+      "keywords": "卡提希娅 鸣潮 cartethyia 精灵 金发 王冠"
+    },
+    "zh-TW": {
+      "name": "卡提希婭",
+      "studioTitle": "卡提希婭 Studio",
+      "tagline": "鳴潮 · 43 件精模",
+      "featureHint": "銀藍荊棘王冠、精靈耳、金色長髮與裙擺物理聯動",
+      "keywords": "卡提希婭 鳴潮 cartethyia 精靈 金髮 王冠"
+    }
+  }
+}

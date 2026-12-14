@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "name": "Cartethyia Live2D Pack",
+  "characters": [
+    {
+      "id": "cartethyia",
+      "path": "characters/cartethyia"
+    }
+  ]
+}
